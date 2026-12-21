@@ -20,6 +20,12 @@ export default function Contact() {
       </section>
       <section className="py-14"><div className="wrap grid gap-8 lg:grid-cols-[1fr_1.4fr]">
         <div className="space-y-4">
+          <a href="tel:+17347361720" className="card flex items-center gap-3 p-6 hover:border-blue">
+            <span className="grid h-11 w-11 place-items-center rounded-xl bg-blue/10 text-blue" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round"><path d="M4 3h4l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v4a1 1 0 0 1-1 1A18 18 0 0 1 3 4a1 1 0 0 1 1-1Z" /></svg>
+            </span>
+            <div><div className="text-sm text-mist">Call us</div><div className="font-semibold">+1 (734) 736-1720</div></div>
+          </a>
           <a href="mailto:motoversespareparts@gmail.com" className="card flex items-center gap-3 p-6 hover:border-blue">
             <span className="grid h-11 w-11 place-items-center rounded-xl bg-blue/10 text-blue"><svg width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2"><rect x="1" y="3" width="18" height="14" rx="2" /><path d="m1 5 9 6 9-6" /></svg></span>
             <div><div className="text-sm text-mist">Email us</div><div className="font-semibold">motoversespareparts@gmail.com</div></div>
