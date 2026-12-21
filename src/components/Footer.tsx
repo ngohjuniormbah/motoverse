@@ -19,7 +19,7 @@ export function Footer() {
           </div>
           <FCol title="Shop" links={[["All Parts","/products"],["Engine","/products"],["Brakes","/products"],["Suspension","/products"]]} />
           <FCol title="Company" links={[["Services","/services"],["Brands","/#brands"],["Contact","/contact"]]} />
-          <FCol title="Contact" links={[["Email us","mailto:motoversespareparts@gmail.com"],["TikTok","#"],["Facebook","#"]]} />
+          <FCol title="Contact" links={[["+1 (734) 736-1720","tel:+17347361720"],["Email us","mailto:motoversespareparts@gmail.com"],["TikTok","#"],["Facebook","#"]]} />
         </div>
         <div className="flex flex-wrap items-center justify-between gap-4 pt-7">
           <span className="text-sm text-mist">© {new Date().getFullYear()} Motoverse. All rights reserved.</span>
